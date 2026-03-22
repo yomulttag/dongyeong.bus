@@ -1,0 +1,78 @@
+body {
+  font-family: 'Pretendard', 'Noto Sans KR', Arial, sans-serif;
+  background-color: #121212;
+  color: white;
+  text-align: left;
+  padding-left: 20px;
+  font-size: 16px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+h2 {
+  font-weight: 600;
+}
+
+button {
+  background-color: #1e1e1e;
+  color: white;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+li {
+  margin: 5px 0;
+}
+
+/* 선택된 버튼 */
+button.active {
+  background-color: white;
+  color: black;
+  font-weight: bold;
+}
+
+/* 정류장 스타일 */
+li {
+  padding: 5px;
+  border-left: 4px solid transparent;
+}
+
+body {
+  font-size: 24px;
+}
+
+h1 {
+  font-size: 48px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+#map {
+  display: none;
+  width: 1000px;
+  margin-top: 40px;
+}
+
+h1 {
+  cursor: pointer;
+}
