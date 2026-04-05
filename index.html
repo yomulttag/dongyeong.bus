@@ -5,17 +5,30 @@
   <title>동영 버스 공식 홈페이지</title>
   <link rel="stylesheet" href="style.css">
 </head>
+<div id="tip">
+  tip : 노선을 클릭한 다음 정류장을 클릭해보세요
+</div>
 <body>
 
   <h1 id="home">🚌 버스 노선 안내</h1>
 
   <div id="menu"></div>
 
-<h2 id="title">노선을 선택하세요</h2>
+  <img id="map">
 
-<ul id="stops"></ul>
+<div class="container">
+  <div class="left">
+    <h2 id="title"></h2>
+    <ul id="stops"></ul>
 
-<img id="map" src="">
+    <!-- ⭐ 여기로 이동 -->
+    <img id="map">
+  </div>
+
+  <div class="right">
+    <img id="stopImage">
+  </div>
+</div>
 
   <script src="script.js"></script>
 </body>
